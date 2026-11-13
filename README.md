@@ -1,6 +1,6 @@
 <br>
 <div align="center">
-<a href="https://hits.sh/github.com/daniedibles/"><img alt="Hits" src="https://hits.sh/github.com/daniedibles.svg?label=%CF%81%CE%B1%D1%82%CE%B9%E1%B4%87%CE%B7%D1%82%D1%95&color=c9c9c8&labelColor=23332f"/></a>
+
 
 
 <table border="0">
