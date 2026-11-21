@@ -7,7 +7,7 @@
   <tr>
     <!-- LEFT SIDE: CHARACTER ART / SKIN SPREAD -->
     <td width="60%" align="center" valign="middle" border="0">
-      <img width="640" height="829" alt="IMG_9403" src="https://github.com/user-attachments/assets/9853c2f2-c987-4b02-b7b6-0046dfb25bd5" />
+     <img width="501" height="498" alt="IMG_0018-removebg-preview" src="https://github.com/user-attachments/assets/05c01bfe-1fb5-449b-a824-eff7634af249" />
       <br>
       <sub style="color: #7cca92; font-family: monospace;">"Make it stop, make it stop... Pretty please, a prescription!"
 </sub>
@@ -15,7 +15,7 @@
   <!-- RIGHT SIDE: MINIMAL BIO AND LINKS -->
     <td width="40%" valign="top" border="0">
       <font size="3" face="monospace">
-       <font color="#4a7ba7"><b>a̶n̶g̶e̶l̶i̶c̶r̶0̶t̶</b></font> 💊 <sub><i><font color="#dfd5c6;">they/he</font></i></sub>
+       <font color="#4a7ba7"><b>a̶n̶g̶e̶l̶i̶c̶r̶0̶t̶</b></font> <sub><i><font color="#dfd5c6;">they/he</font></i></sub>
   <br><br>
   
   <b><font color="#dfd5c6;">"dunno how much longer i can do this shit man."</font></b>
@@ -34,8 +34,8 @@
   <br><br><br>
   
   <!-- LINKS SECTION -->
-  <a href="https://angelicr0t.atabook.org"><b><font color="#4a7ba7">atabook!</font></b></a> 💉 
-  <br>  <a href="https://momentom0rii.straw.page"><b><font color="#4a7ba7">strawpage</font></b></a> 💊
+  <a href="https://angelicr0t.atabook.org"><b><font color="#4a7ba7">atabook!</font></b></a> 🗝 
+  <br>  <a href="https://momentom0rii.straw.page"><b><font color="#4a7ba7">strawpage</font></b></a> ✒️
 
   </font>
     </td>
